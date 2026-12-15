@@ -1,0 +1,259 @@
+html, 
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Source Sans 3", monospace;
+}
+
+body{
+    min-width: 480px;
+}
+
+main{
+    background-color: #FAFAFA;
+}
+
+header{
+    font-family: "Roboto", sans-serif;
+    display: flex;
+    background-color: #ffffff;
+    padding: 1em 1.25em;
+    align-items: center;
+    font-weight: bold;
+}
+
+header h1, 
+header ul{
+    font-size: 1rem;
+}
+
+header h1{
+    padding-left: 0.3em;
+}
+
+header ul{
+    display: flex;
+    list-style-type: none;
+    margin-left: auto;
+    gap: 1rem;
+}
+
+header ul a{
+    color: #000000;
+    text-decoration: none;
+}
+
+.logo{
+    color: #ffffff;
+    width: 2rem;
+    height: 2rem;
+}
+
+.featured-post{
+    display: grid;
+    align-content: end;
+    color: #ffffff;
+    padding: 5em 1.5em 2em;
+    background: url("../images/featured-post.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    min-height: 18.75rem;
+    height: 30.5rem;
+    box-sizing: border-box;
+}
+
+.featured-post h2{
+    font-size: 2rem;
+    margin: 0;
+}
+
+.featured-post time{
+    font-size: 0.75rem;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+}
+
+.featured-post p{
+    font-size: 1rem;
+    line-height: 1.5rem;
+}
+
+.featured-post a{
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Post content */
+
+.post-content{
+    padding: 2em 1.5em;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.post-content-image{
+    order: 1;
+}
+
+.post-content-image img{
+    max-width: 100%;
+    width: 100%;
+    max-height: 20rem;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.post-content-main{
+    order: 2;
+}
+
+/* Recent posts heading */
+
+.recent-posts h2{
+    text-align: center;
+}
+
+/* ------------ About me section ------------ */
+
+.my-section{
+    padding: 0.5em 1.5em;
+}
+
+.about-me{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: left;
+}
+
+.avatar{
+    border-radius: 50%;
+    max-height: 10rem;
+    max-width: 10rem;
+    aspect-ratio: 1;
+    margin: 0;
+}
+
+.about-me p{
+    font-size: 1.5rem;
+    margin: 0;
+    line-height: 1.5em;
+}
+
+.about-me p strong{
+    font-size: 2rem;
+    line-height: 1.5em;
+}
+
+.my-intro p{
+    font-size: 1rem;
+    line-height: 1.5em;
+}
+
+.my-intro p strong{
+    font-size: 1.25rem;
+    line-height: 1.5em;
+}
+
+/* Container Div for rendering homepage posts and recent posts */
+
+.posts-container{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin: 2em 1.5em;
+}
+
+.post{
+    min-height: 18.75rem;
+    width: 100%;
+}
+
+.post img{
+    height: 14.5rem;
+    width: 100%;
+    margin-bottom: 0.5em;
+    border-radius: 8px;
+}
+
+.post a{
+    color: #000000;
+    text-decoration: none;
+}
+
+
+.view-more{
+    display: block;
+    margin: 2em auto;
+    padding: 0.5em 1em;
+    background-color: #ffffff;
+    color: #000000;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: underline;
+    font-size: 1rem;
+}
+
+footer{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding: 2em 1.5em;
+    background-color: #202020;
+    font-size: 0.875rem;
+    min-height: 6.56rem;
+    color: #ffffff;
+}
+
+footer p{
+    margin: 0;
+}
+
+/* Changing the layout for desktop devices */
+
+@media(min-width: 768px ){
+
+    header{
+        padding: 1em 4em;
+    }
+
+    .posts-container{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+        margin: 4em 3em;
+    }
+
+    .post{
+        min-height: 18.75rem;
+    }
+
+    .post-content{
+        padding: 4em 3em;
+    }
+
+    .post-content-main,
+    .post-content-intro{
+        padding: 0.5em 3em;
+    }
+
+    .my-section{
+        padding: 4em 3em;
+    }
+
+    .about-me{
+        display: flex;
+        flex-direction: row;
+        gap: 2rem;
+        align-items: center;
+    }
+
+    .my-intro{
+        padding: 0 3em;
+    }
+
+}
