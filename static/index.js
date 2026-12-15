@@ -8,7 +8,7 @@ function createArticle(post){
     const postElement = document.createElement('article');
     postElement.classList.add('post');
     postElement.innerHTML = `
-        <img src="../${post.image}" alt="${post.title}">
+        <img src="/${post.image}" alt="${post.title}">
         <time datetime="${post.date}">${post.date}</time>
         <h2>${post.title}</h2>
         <p>${post.intro}</p>
